@@ -1,1 +1,1 @@
-# The-Love-Letter-Mystery-algo
+# The-Love-Letter-Mystery-algo The function calculates the minimum number of operations needed to make the string a palindrome by comparing characters from both ends. Each operation reduces the difference in ASCII values between mismatched characters until they match.
